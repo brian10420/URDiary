@@ -4,6 +4,13 @@
   <img src="desktop/assets/icon.jpg" alt="URDiary toast-diary mascot" width="333">
 </p>
 
+<p align="center">
+  <b>Watch the 90-second intro</b> ·
+  <a href="https://github.com/brian10420/URDiary/releases/download/intro-video-v1/URDiary-intro-en.mp4">English</a> ·
+  <a href="https://github.com/brian10420/URDiary/releases/download/intro-video-v1/URDiary-intro-zh.mp4">中文</a>
+  (<a href="https://github.com/brian10420/URDiary/releases/tag/intro-video-v1">release page ・ 介紹影片</a>)
+</p>
+
 **URDiary** is a free, open-source emotional diary that runs entirely on your own computer. You chat with an AI companion that truly listens — it remembers your past entries, checks in on you daily, and turns each conversation into a structured diary entry. Built for students and anyone under pressure who is used to bottling things up, so they can feel heard, remembered, and seen.
 
 **你的資料不離開你的電腦。** 日記存在本機 SQLite 檔案裡，API 金鑰加密存在你自己的機器上，沒有雲端伺服器、沒有帳號註冊、沒有追蹤。[繁體中文說明請見下方](#繁體中文)。
